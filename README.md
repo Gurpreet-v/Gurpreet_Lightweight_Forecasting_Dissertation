@@ -1,18 +1,13 @@
-Lightweight Neural Networks for Medium-Range Particulate Matter Forecasting over the Indian Subcontinent
+# Lightweight Neural Networks for Medium-Range Particulate Matter Forecasting over the Indian Subcontinent
 
 Gurpreet Virk
 
-Supporting Authors:
 Kaushik Gopalan,
 Ansh Kushwaha
 
 
-# PM Concentration Forecasting over India using U-Net
 
-A 2D U-Net pipeline for short-to-medium range forecasting of surface particulate matter
-(PM1, PM2.5, PM10) at lead times of 6 to 48 hours, trained on CAMS reanalysis fields
-over the Indian subcontinent. The codebase covers data loading, model training,
-evaluation against persistence baselines, and an ablation suite.
+A 2D U-Net pipeline for short-to-medium range forecasting of surface particulate matter (PM1, PM2.5, PM10) at lead times of 6 to 48 hours, trained on CAMS reanalysis fields over the Indian subcontinent. 
 
 
 
