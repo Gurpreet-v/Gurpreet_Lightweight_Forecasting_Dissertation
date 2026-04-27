@@ -3,7 +3,7 @@ Lightweight Neural Networks for Medium-Range Particulate Matter Forecasting over
 Gurpreet Virk
 
 Supporting Authors:
-Kaushik Gopalan
+Kaushik Gopalan,
 Ansh Kushwaha
 
 
